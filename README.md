@@ -12,8 +12,7 @@
 
 ```text
 🎓 3° semestre de Análise e Desenvolvimento de Sistemas — IFBA
-💻 Estudando Java, C, Estruturas de Dados e POO
-🗄️ Aprendendo SQL básico
+💻 Estudando Java, Spring Boot, Postgres, Docker, Análise de Sistemas
 🔧 Utilizando Git e GitHub no dia a dia
 📈 Sempre evoluindo, um commit de cada vez
 ```
@@ -23,23 +22,9 @@
 <div align="center">
 
 ![Java](https://skillicons.dev/icons?i=java)
-![C](https://skillicons.dev/icons?i=c)
-![MySQL](https://skillicons.dev/icons?i=mysql)
+![Postgres](https://skillicons.dev/icons?i=postgres)
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
 ![VSCode](https://skillicons.dev/icons?i=vscode)
-
-</div>
-
-### 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=cauaDev74&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cauaDev74&layout=compact&theme=tokyonight&hide_border=true" width="35%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=cauaDev74&theme=tokyonight&hide_border=true" width="60%"/>
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=100&section=footer" width="100%"/>
